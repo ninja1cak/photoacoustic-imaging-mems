@@ -1,6 +1,7 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
 <Project Type="Project" LVVersion="26008000">
 	<Item Name="My Computer" Type="My Computer">
+		<Property Name="NI.SortType" Type="Int">3</Property>
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.control.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.tcp.enabled" Type="Bool">false</Property>
@@ -11,9 +12,9 @@
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="CH341SER.EXE" Type="Document" URL="../../Driver/CH341SER.EXE"/>
-		<Item Name="closePort.vi" Type="VI" URL="../closePort.vi"/>
 		<Item Name="Icon PAI.ico" Type="Document" URL="../../ICON/Icon PAI.ico"/>
 		<Item Name="NI License Activator 1.2.exe" Type="Document" URL="../../License/NI License Activator 1.2.exe"/>
+		<Item Name="closePort.vi" Type="VI" URL="../FULL HIERACHY/closePort.vi"/>
 		<Item Name="Photoacoustic Imaging.vi" Type="VI" URL="../Photoacoustic Imaging.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build">
