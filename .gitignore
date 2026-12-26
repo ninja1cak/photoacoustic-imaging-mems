@@ -1,4 +1,4 @@
-*.UserState
-*.lvlps
-*.aliases
+**.UserState
+**.lvlps
+**.aliases
 **/Project Backups/
