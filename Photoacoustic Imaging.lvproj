@@ -16,6 +16,7 @@
 		<Item Name="NI License Activator 1.2.exe" Type="Document" URL="../../License/NI License Activator 1.2.exe"/>
 		<Item Name="closePort.vi" Type="VI" URL="../FULL HIERACHY/closePort.vi"/>
 		<Item Name="Photoacoustic Imaging.vi" Type="VI" URL="../Photoacoustic Imaging.vi"/>
+		<Item Name="continous record audio.vi" Type="VI" URL="../../photoaccoustic/FULL HIERACHY/continous record audio.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="PAI" Type="EXE">
